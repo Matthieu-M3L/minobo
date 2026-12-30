@@ -7,7 +7,7 @@
 <h2>1. Installe TestFlight</h2>
 <p><a class="bouton" href="https://apps.apple.com/app/testflight/id899247664">Télécharger TestFlight</a></p>
 <h2>2. Rejoins le test</h2>
-<p id="direct" hidden><a class="bouton" id="lien">Installer Minobo</a></p>
+<div id="direct" hidden><p><a class="bouton" id="lien">Installer Minobo</a></p><p>Touche ce bouton sur ton iPhone une fois TestFlight installé. TestFlight s’ouvre : accepte l’invitation, puis installe Minobo.</p><p class="petit">« N’accepte plus de nouveaux testeurs » ? Réessaie un peu plus tard, ou écris à <a href="mailto:contact-minobo@pm.me">contact-minobo@pm.me</a>.</p></div>
 <div id="demande">
 <form id="inscription">
 <label for="adresse">Ton adresse e-mail</label>
@@ -20,9 +20,9 @@
 <p class="petit"><strong>Ton adresse</strong> sert seulement à t'inviter au test, par TestFlight. Cette page ne l'enregistre pas. Pour la faire retirer, écris à la même adresse.</p>
 </div></main><footer>Contact : <a href="mailto:contact-minobo@pm.me">contact-minobo@pm.me</a></footer>
 <script>
-// Quand Apple aura validé le test public, mettre ici le lien https://testflight.apple.com/join/... :
-// la page proposera alors l'installation directe, sans e-mail.
-const LIEN_PUBLIC = "";
+// Lien public TestFlight : la page propose directement l’installation.
+// S’il est vide, elle revient à la demande par e-mail.
+const LIEN_PUBLIC = "https://testflight.apple.com/join/ju9Wpkvz";
 if (/^https:\/\/testflight\.apple\.com\/join\/[A-Za-z0-9]+$/.test(LIEN_PUBLIC)) {
   document.getElementById("lien").href = LIEN_PUBLIC;
   document.getElementById("direct").hidden = false;
